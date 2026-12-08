@@ -1,3 +1,5 @@
+
+This technique doesn't work anymore, and Neo has updated the config file.
 # Bypass Neo23x0 auditd Config with execveat Syscall for process creation
 This repository provides a Proof of Concept (PoC) demonstrating how the execveat syscall can be used to bypass the Neo23x0 auditd configuration for process creation. The PoC highlights potential gaps in the default auditd configuration and how attackers can evade detection by using alternative syscalls that aren't typically monitored.
 ## Purpose
